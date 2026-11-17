@@ -27,6 +27,12 @@
     <lastmod>2026-09-28</lastmod>
   </url>
 
+  <!-- General CV (AI, founder and games roles), static HTML at public/cv/. -->
+  <url>
+    <loc>https://teodorlutoiu.com/cv/</loc>
+    <lastmod>2026-11-17</lastmod>
+  </url>
+
   <!-- TikTok platform-compliance pages for the Retro Many Money channel, served
        as static HTML from public/retromanymoney/. Listed because they are real,
        canonical, publicly reachable documents on this domain and TikTok's app
